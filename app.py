@@ -35,6 +35,18 @@ def app_ads_txt():
 def home():
 	return render_template('index.html')
 
+@app.route('/relay')
+def relay_home():
+    return app.send_static_file('relay/index.html')
+
+@app.route('/relay/support')
+def relay_support():
+    return app.send_static_file('relay/support.html')
+
+@app.route('/relay/privacy')
+def relay_privacy():
+    return app.send_static_file('relay/privacy.html')
+
 @app.route('/vitwo')
 def vitwo_root_redirect():
     return redirect(url_for('vitwo_landing_lang', lang_code='en'))
