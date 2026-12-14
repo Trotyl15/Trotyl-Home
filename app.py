@@ -1,4 +1,5 @@
 import os
+from menuly_api import api as menuly_api
 from random import choices
 from secrets import choice
 from unicodedata import name
@@ -26,6 +27,7 @@ app = Flask(__name__, static_folder = 'src')
 app.config['SQLALCHEMY_DATABASE_URI'] = os.getenv('DATABASE_URL') or 'sqlite:///trotyl.db'
 app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
 app.config['SECRET_KEY'] = os.getenv('SECRET_KEY', 'thisissecret')
+app.register_blueprint(menuly_api)
 db = SQLAlchemy(app)
 @app.route('/app-ads.txt')
 def app_ads_txt():
