@@ -37,17 +37,22 @@ def app_ads_txt():
 def home():
 	return render_template('index.html')
 
+from pathlib import Path
+import json
+
+RELAY = json.loads((Path(__file__).parent / 'templates/relay/content.json').read_text(encoding='utf8'))
+
 @app.route('/relay')
-def relay_home():
-    return app.send_static_file('relay/index.html')
-
-@app.route('/relay/support')
-def relay_support():
-    return app.send_static_file('relay/support.html')
-
-@app.route('/relay/privacy')
-def relay_privacy():
-    return app.send_static_file('relay/privacy.html')
+@app.route('/relay/<any(support,privacy):section>')
+@app.route('/<lang_code>/relay')
+@app.route('/<lang_code>/relay/<any(support,privacy):section>')
+def relay_home(lang_code=None, section=''):
+    # The iOS trial uses HEAD /relay as a clock reference. Keep a direct 200.
+    lang = (lang_code or request.accept_languages.best_match(list(RELAY)) or 'en').lower()
+    lang = {'zh':'zh-hans','zh-cn':'zh-hans','zh-tw':'zh-hant','pt':'pt-br','ja-jp':'ja','es-es':'es','en-us':'en'}.get(lang,lang)
+    if lang not in RELAY:
+        lang = 'en'
+    return render_template('relay/page.html', c=RELAY[lang], lang=lang, languages=RELAY, section=section)
 
 @app.route('/vitwo')
 def vitwo_root_redirect():

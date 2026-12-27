@@ -1,0 +1,290 @@
+{
+  "en": {
+    "language": "English",
+    "home": "Home",
+    "support": "Setup & support",
+    "privacy": "Privacy",
+    "headline": "Your computer, within thumb’s reach.",
+    "intro": "Turn your iPhone or iPad into a gamepad, trackpad and keyboard. Switch from playing a game to typing in chat with a tap.",
+    "latency": "Direct Wi-Fi or USB input keeps latency low. Response depends on your device and network.",
+    "download": "Download the receiver on your computer",
+    "windows": "Extract the entire ZIP and run Relay.exe. Click the tray icon for your code. Only virtual gamepads need ViGEmBus.",
+    "mac": "Open Relay in the menu bar and allow Accessibility. Gamepad buttons and sticks map to keyboard and mouse. The beta is not notarized and macOS may block it.",
+    "pair": "In Relay, tap Connect PC, select the same trusted Wi-Fi network or use a USB data cable, then enter the six-digit code from your computer. Input is unencrypted.",
+    "trial": "Try all controls free for 3 days. After 72 hours, a one-time purchase is required to keep controlling your computer. No subscription or automatic charge. Internet is needed to start and verify the trial. Restore purchases in Settings.",
+    "help": "If Wi-Fi discovery fails, allow Local Network and enter the computer’s IP address. For USB, unlock your device, trust the computer and install Apple Devices on Windows.",
+    "tag": "en",
+    "policy": [
+      "Relay sends gamepad, keyboard and pointer input directly to the Windows / macOS receiver you pair with. Local Network access lets Relay find nearby PCs. The pairing code authorizes input. Traffic is unencrypted, so use a trusted network or USB.",
+      "Your theme and control preferences stay on your device. The receiver stores diagnostic logs on your PC and can remember a custom pairing code. Delete the iOS app to remove its settings. Receiver data is stored under %LOCALAPPDATA%/Relay on Windows.",
+      "The iOS app has no account, advertising or analytics. The developer does not receive controller input. If you contact support, your email address and the information you send are used to answer your request. For privacy questions or deletion requests, email trotyl15@outlook.com.",
+      "Apple verifies purchases. During the trial, Relay checks the time at trotyl.xyz without sending input or purchase data."
+    ],
+    "modes": [
+      "Controller",
+      "Trackpad",
+      "Keyboard"
+    ],
+    "tips": [
+      "Choose a layout and play on Windows.",
+      "Scroll with two fingers. Double-tap and hold to drag.",
+      "Switch to the keyboard without leaving Relay."
+    ]
+  },
+  "zh-hans": {
+    "language": "简体中文",
+    "home": "主页",
+    "support": "设置与支持",
+    "privacy": "隐私",
+    "headline": "用手机，轻松掌控电脑。",
+    "intro": "把 iPhone 或 iPad 变成手柄、触控板和键盘。玩游戏时想回消息，轻点一下就能切换。",
+    "latency": "通过 Wi-Fi 或 USB 直连电脑，减少输入延迟。实际响应速度取决于设备和网络。",
+    "download": "在电脑上下载接收端",
+    "windows": "完整解压 ZIP，运行 Relay.exe，点击系统托盘图标查看配对码。只有虚拟手柄需要 ViGEmBus。",
+    "mac": "在菜单栏打开 Relay 并允许辅助功能。手柄按键与摇杆映射为键鼠输入。测试版未经 Apple 公证，macOS 可能阻止打开。",
+    "pair": "在 Relay 点「连接电脑」，连接同一可信 Wi-Fi 或使用 USB 数据线，输入电脑上的六位配对码。输入数据未经加密。",
+    "trial": "免费体验全部功能 3 天。72 小时后需一次性购买永久解锁才能继续控制电脑。无订阅，不自动扣费。开始及验证试用需要联网，可在设置中恢复购买。",
+    "help": "找不到电脑时，允许本地网络权限并手动输入电脑 IP。使用 USB 时解锁手机、信任电脑，Windows 需安装 Apple 设备。",
+    "tag": "zh-Hans",
+    "policy": [
+      "手柄、键盘和指针输入直接发送到配对的 Windows / macOS 接收端。本地网络权限用于发现电脑，配对码用于授权。通信未加密，请使用可信网络或 USB。",
+      "主题和操作偏好保存在设备上，删除应用可移除设置。电脑端在 %LOCALAPPDATA%/Relay 保存诊断日志及可选的自定配对码。",
+      "无需注册，无广告和分析。开发者不接收控制输入。支持邮件和所附信息仅用于答复。隐私或删除请求请联系 trotyl15@outlook.com。",
+      "Apple 验证购买。试用时 Relay 向 trotyl.xyz 校时，不发送输入或购买数据。"
+    ],
+    "modes": [
+      "手柄",
+      "触控板",
+      "键盘"
+    ],
+    "tips": [
+      "选好熟悉的按键布局，畅玩 Windows 游戏。",
+      "双指滚动，轻点两次并按住即可拖动。",
+      "不用离开 Relay，随时切换键盘。"
+    ]
+  },
+  "zh-hant": {
+    "language": "繁體中文",
+    "home": "首頁",
+    "support": "設定與支援",
+    "privacy": "隱私權",
+    "headline": "用手機，輕鬆掌控電腦。",
+    "intro": "將 iPhone 或 iPad 變成手把、觸控板和鍵盤。玩遊戲時想回訊息，點一下就能切換。",
+    "latency": "透過 Wi-Fi 或 USB 直連電腦，降低輸入延遲。實際反應速度依裝置與網路而異。",
+    "download": "在電腦下載接收端",
+    "windows": "完整解壓縮 ZIP，執行 Relay.exe，點選系統匣圖示查看配對碼。只有虛擬手把需要 ViGEmBus。",
+    "mac": "從選單列開啟 Relay 並允許輔助使用。手把按鍵與搖桿對應至鍵盤和滑鼠。測試版未經 Apple 公證，macOS 可能阻擋執行。",
+    "pair": "在 Relay 點選「連接電腦」，使用同一個可信任的 Wi-Fi 或 USB 傳輸線，輸入電腦上的六位數配對碼。輸入資料未加密。",
+    "trial": "免費體驗所有功能 3 天。72 小時後需一次買斷才能繼續控制電腦。無訂閱，不自動扣款。開始與驗證試用需要網路，可在設定中回復購買。",
+    "help": "找不到電腦時，允許區域網路權限並輸入電腦 IP。使用 USB 時請解鎖裝置、信任電腦，Windows 需安裝 Apple 裝置。",
+    "tag": "zh-Hant",
+    "policy": [
+      "手把、鍵盤和指標輸入直接傳送至配對的 Windows / macOS 接收端。區域網路權限用於尋找電腦，配對碼用於授權。通訊未加密，請使用可信網路或 USB。",
+      "主題和操作偏好保留在裝置上，刪除 App 可移除設定。電腦端在 %LOCALAPPDATA%/Relay 儲存診斷記錄及選用的自訂配對碼。",
+      "無須註冊，無廣告和分析。開發者不接收控制輸入。支援郵件與資訊僅供回覆。隱私或刪除請聯絡 trotyl15@outlook.com。",
+      "Apple 驗證購買。試用時 Relay 向 trotyl.xyz 校時，不傳送輸入或購買資料。"
+    ],
+    "modes": [
+      "手把",
+      "觸控板",
+      "鍵盤"
+    ],
+    "tips": [
+      "選好熟悉的按鍵配置，暢玩 Windows 遊戲。",
+      "雙指捲動，點兩下並按住即可拖移。",
+      "不必離開 Relay，隨時切換鍵盤。"
+    ]
+  },
+  "ja": {
+    "language": "日本語",
+    "home": "ホーム",
+    "support": "設定とサポート",
+    "privacy": "プライバシー",
+    "headline": "手元でパソコンを操作。",
+    "intro": "iPhone や iPad がゲームパッド、トラックパッド、キーボードに。ゲーム中もタップひとつでチャット入力に切り替えられます。",
+    "latency": "Wi-Fi または USB で直接接続し、入力遅延を抑えます。応答速度は端末とネットワークにより異なります。",
+    "download": "パソコンに受信アプリをダウンロード",
+    "windows": "ZIP をすべて展開し、Relay.exe を起動。タスクトレイでコードを確認します。仮想パッドにのみ ViGEmBus が必要です。",
+    "mac": "メニューバーの Relay でアクセシビリティを許可します。パッドはキーとマウスに割り当てられます。ベータ版は未公証で、macOS が起動を制限する場合があります。",
+    "pair": "Relay で「PC 接続」をタップ。同じ信頼できる Wi-Fi または USB ケーブルでつなぎ、パソコンの6桁のコードを入力します。通信は暗号化されません。",
+    "trial": "全機能を3日間無料で試せます。72時間後の操作には買い切りの解除が必要です。サブスクリプションも自動課金もありません。試用の開始と確認にはネット接続が必要です。購入は設定から復元できます。",
+    "help": "検出できない場合はローカルネットワークを許可し、IP アドレスを入力。USB は端末を解除してコンピュータを信頼し、Windows に Apple デバイスをインストールします。",
+    "tag": "ja",
+    "policy": [
+      "入力はペアリングした Windows / macOS PC に直接送信されます。ローカルネットワークで PC を検出し、コードで許可します。暗号化されないため、信頼できるネットワークか USB を使ってください。",
+      "設定は端末に保存され、アプリを削除すると消えます。PC の %LOCALAPPDATA%/Relay に診断ログと任意のコードを保存します。",
+      "アカウント、広告、分析はありません。開発者は入力を受け取りません。メールと内容は回答に利用します。プライバシーや削除の窓口は trotyl15@outlook.com です。",
+      "購入は Apple が確認します。体験時に trotyl.xyz で時刻を確認し、入力や購入情報は送りません。"
+    ],
+    "modes": [
+      "パッド",
+      "トラックパッド",
+      "キーボード"
+    ],
+    "tips": [
+      "好みのボタン配置で Windows ゲームをプレイ。",
+      "2本指でスクロール。ダブルタップして長押しでドラッグ。",
+      "Relay の画面ですぐにキーボードに切り替え。"
+    ]
+  },
+  "es": {
+    "language": "Español",
+    "home": "Inicio",
+    "support": "Configuración y ayuda",
+    "privacy": "Privacidad",
+    "headline": "Tu ordenador, al alcance del pulgar.",
+    "intro": "Convierte tu iPhone o iPad en mando, panel táctil y teclado. Pasa del juego al chat con un toque.",
+    "latency": "La conexión directa por Wi-Fi o USB reduce la latencia. La respuesta depende de tu dispositivo y de la red.",
+    "download": "Descarga el receptor en tu ordenador",
+    "windows": "Extrae todo el ZIP y abre Relay.exe. Pulsa el icono de la bandeja para ver el código. Solo el mando virtual requiere ViGEmBus.",
+    "mac": "Abre Relay en la barra de menús y permite Accesibilidad. El mando simula teclado y ratón. macOS puede bloquear esta beta sin notarizar.",
+    "pair": "Pulsa Conectar, usa la misma red Wi-Fi de confianza o un cable USB de datos e introduce el código de seis dígitos del ordenador. Los datos no se cifran.",
+    "trial": "Prueba todos los controles gratis durante 3 días. Tras 72 horas se necesita una compra única para seguir usándolos. Sin suscripción ni cobros automáticos. Se requiere internet para iniciar y verificar la prueba. Restaura las compras en Ajustes.",
+    "help": "Si no aparece el equipo, permite Red local e introduce la IP. Para USB, desbloquea el dispositivo, confía en el ordenador e instala Dispositivos Apple en Windows.",
+    "tag": "es",
+    "policy": [
+      "El mando, el teclado y el puntero envían datos directamente al PC enlazado. La red local permite encontrarlo y el código autoriza el control. Usa una red de confianza o USB porque el tráfico no está cifrado.",
+      "Los ajustes se guardan en el dispositivo y se eliminan al borrar la app. El receptor guarda registros de diagnóstico y el código personalizado opcional en %LOCALAPPDATA%/Relay.",
+      "Sin cuentas, publicidad ni análisis. El desarrollador no recibe las entradas. Usamos tu correo y mensaje para responder. Para consultas o eliminación escribe a trotyl15@outlook.com.",
+      "Apple verifica las compras. Durante la prueba se consulta la hora en trotyl.xyz sin enviar entradas ni compras."
+    ],
+    "modes": [
+      "Mando",
+      "Panel",
+      "Teclado"
+    ],
+    "tips": [
+      "Elige los botones y juega en Windows.",
+      "Desliza con dos dedos. Toca dos veces y mantén para arrastrar.",
+      "Cambia al teclado sin salir de Relay."
+    ]
+  },
+  "fr": {
+    "language": "Français",
+    "home": "Accueil",
+    "support": "Installation et assistance",
+    "privacy": "Confidentialité",
+    "headline": "Votre ordinateur au bout des doigts.",
+    "intro": "Transformez votre iPhone ou iPad en manette, pavé tactile et clavier. Passez du jeu au chat en un geste.",
+    "latency": "La connexion directe par Wi-Fi ou USB réduit la latence. La réactivité varie selon votre appareil et votre réseau.",
+    "download": "Téléchargez le récepteur sur votre ordinateur",
+    "windows": "Décompressez le ZIP en entier et lancez Relay.exe. Cliquez sur l’icône de notification pour lire le code. Seule la manette virtuelle nécessite ViGEmBus.",
+    "mac": "Ouvrez Relay dans la barre des menus et autorisez l’accessibilité. La manette simule le clavier et la souris. macOS peut bloquer cette bêta non notariée.",
+    "pair": "Touchez Connexion, utilisez le même Wi-Fi de confiance ou un câble USB de données et saisissez le code à six chiffres de l’ordinateur. Les commandes ne sont pas chiffrées.",
+    "trial": "Essayez toutes les commandes gratuitement pendant 3 jours. Après 72 h, un achat unique est nécessaire pour continuer. Aucun abonnement ni débit automatique. Internet est requis pour démarrer et vérifier l’essai. Restaurez vos achats dans Réglages.",
+    "help": "Autorisez le réseau local et entrez l’adresse IP si nécessaire. Pour USB, déverrouillez l’appareil, faites confiance à l’ordinateur et installez Appareils Apple sous Windows.",
+    "tag": "fr",
+    "policy": [
+      "Relay envoie les commandes de la manette, du clavier et du pointeur directement au récepteur Windows / macOS jumelé. L’accès au réseau local permet de trouver les PC proches. Le code autorise les commandes. Les données circulent sans chiffrement. Utilisez un réseau de confiance ou USB.",
+      "Le thème et les préférences restent sur l’appareil. Le récepteur conserve des journaux de diagnostic et peut mémoriser un code personnel sur le PC. Supprimez l’app iOS pour effacer ses réglages. Données Windows dans %LOCALAPPDATA%/Relay.",
+      "Pas de compte, de publicité ni d’analyse dans l’app iOS. Le développeur ne reçoit pas vos commandes. Votre adresse e-mail et les renseignements envoyés servent à répondre aux demandes d’aide. Confidentialité et suppression : trotyl15@outlook.com.",
+      "Apple vérifie les achats. Pendant l’essai, Relay consulte l’heure sur trotyl.xyz sans transmettre vos commandes ni vos données d’achat."
+    ],
+    "modes": [
+      "Manette",
+      "Pavé tactile",
+      "Clavier"
+    ],
+    "tips": [
+      "Choisissez la disposition qui vous convient.",
+      "Faites défiler avec deux doigts.",
+      "Écrivez sans quitter Relay."
+    ]
+  },
+  "de": {
+    "language": "Deutsch",
+    "home": "Startseite",
+    "support": "Einrichtung und Hilfe",
+    "privacy": "Datenschutz",
+    "headline": "Dein Rechner in deiner Hand.",
+    "intro": "Nutze dein iPhone oder iPad als Gamepad, Trackpad und Tastatur. Wechsle mit einem Tipp vom Spiel zum Chat.",
+    "latency": "Eine direkte Verbindung per WLAN oder USB hält die Latenz niedrig. Die Reaktionszeit hängt von Gerät und Netzwerk ab.",
+    "download": "Empfänger auf dem Computer laden",
+    "windows": "Entpacke die ZIP vollständig und starte Relay.exe. Das Symbol im Infobereich zeigt den Code. Nur das virtuelle Gamepad braucht ViGEmBus.",
+    "mac": "Öffne Relay in der Menüleiste und erlaube Bedienungshilfen. Das Gamepad steuert Tastatur und Maus. macOS kann die nicht notarisierte Beta blockieren.",
+    "pair": "Tippe auf Verbinden. Nutze dasselbe vertrauenswürdige WLAN oder ein USB-Datenkabel und gib den sechsstelligen Code vom Computer ein. Eingaben sind unverschlüsselt.",
+    "trial": "Teste alle Funktionen 3 Tage kostenlos. Nach 72 Stunden ist ein Einmalkauf erforderlich. Kein Abo und keine automatische Abbuchung. Start und Prüfung benötigen Internet. Käufe lassen sich in den Einstellungen wiederherstellen.",
+    "help": "Falls nötig, erlaube den lokalen Netzwerkzugriff und gib die IP ein. Für USB entsperre das Gerät, vertraue dem Computer und installiere Apple-Geräte unter Windows.",
+    "tag": "de",
+    "policy": [
+      "Relay sendet Gamepad-, Tastatur- und Zeigereingaben direkt an den gekoppelten Windows / macOS-Empfänger. Der lokale Netzwerkzugriff dient der PC-Suche. Der Code erlaubt Eingaben. Die Übertragung ist unverschlüsselt. Nutze ein vertrauenswürdiges Netz oder USB.",
+      "Design und Einstellungen bleiben auf deinem Gerät. Der Empfänger speichert Diagnoseprotokolle und auf Wunsch einen eigenen Code auf dem PC. Lösche die iOS-App, um ihre Einstellungen zu entfernen. Windows-Daten liegen unter %LOCALAPPDATA%/Relay.",
+      "Die iOS-App verwendet keine Konten, Werbung oder Analysen. Der Entwickler erhält keine Eingaben. Bei Supportanfragen werden deine E-Mail-Adresse und Angaben für die Antwort genutzt. Datenschutz und Löschung: trotyl15@outlook.com.",
+      "Apple prüft Käufe. Während des Tests fragt Relay die Uhrzeit bei trotyl.xyz ab, ohne Eingaben oder Kaufdaten zu senden."
+    ],
+    "modes": [
+      "Gamepad",
+      "Touchpad",
+      "Tastatur"
+    ],
+    "tips": [
+      "Wähle dein vertrautes Tastenlayout.",
+      "Scrolle mit zwei Fingern.",
+      "Schreibe direkt in Relay."
+    ]
+  },
+  "ko": {
+    "language": "한국어",
+    "home": "홈",
+    "support": "설정 및 지원",
+    "privacy": "개인정보 보호",
+    "headline": "손끝으로 컴퓨터를 제어하세요.",
+    "intro": "iPhone이나 iPad를 게임패드, 트랙패드, 키보드로 사용하세요. 게임 중 한 번의 탭으로 채팅을 입력할 수 있어요.",
+    "latency": "Wi-Fi 또는 USB로 직접 연결해 입력 지연을 줄입니다. 반응 속도는 기기와 네트워크에 따라 달라집니다.",
+    "download": "컴퓨터에 수신 앱 다운로드",
+    "windows": "ZIP 전체를 풀고 Relay.exe를 실행하세요. 트레이 아이콘에서 코드를 확인하세요. 가상 게임패드에만 ViGEmBus가 필요합니다.",
+    "mac": "메뉴 막대에서 Relay를 열고 손쉬운 사용을 허용하세요. 게임패드는 키보드와 마우스로 작동합니다. 공증되지 않은 베타라 macOS에서 차단될 수 있습니다.",
+    "pair": "PC 연결을 누르고 동일한 신뢰할 수 있는 Wi-Fi나 USB 데이터 케이블로 연결한 뒤 컴퓨터의 여섯 자리 코드를 입력하세요. 입력은 암호화되지 않습니다.",
+    "trial": "모든 기능을 3일간 무료로 체험하세요. 72시간 후에는 한 번 구매해야 계속 사용할 수 있습니다. 구독과 자동 결제는 없습니다. 체험 시작 및 확인 시 인터넷이 필요합니다. 설정에서 구매를 복원하세요.",
+    "help": "검색되지 않으면 로컬 네트워크를 허용하고 IP를 입력하세요. USB는 기기를 잠금 해제하고 컴퓨터를 신뢰한 뒤 Windows에 Apple 기기를 설치하세요.",
+    "tag": "ko",
+    "policy": [
+      "Relay는 게임패드, 키보드 및 포인터 입력을 페어링된 Windows / macOS 수신기로 직접 보냅니다. 로컬 네트워크 접근으로 주변 PC를 찾고 코드로 입력을 허용합니다. 통신은 암호화되지 않으므로 신뢰하는 네트워크나 USB를 사용하세요.",
+      "테마와 조작 설정은 기기에 남습니다. 수신기는 PC에 진단 로그를 저장하며 사용자 코드를 기억할 수 있습니다. 설정을 지우려면 iOS 앱을 삭제하세요. Windows 데이터는 %LOCALAPPDATA%/Relay에 저장됩니다.",
+      "iOS 앱에는 계정, 광고, 분석 기능이 없으며 개발자에게 입력을 보내지 않습니다. 지원 요청 시 이메일 주소와 제공한 정보는 답변에 사용됩니다. 개인정보 문의 및 삭제 요청은 trotyl15@outlook.com으로 보내세요.",
+      "Apple이 구입을 확인합니다. 체험 중 Relay는 입력이나 구입 정보를 전송하지 않고 trotyl.xyz에서 시간을 확인합니다."
+    ],
+    "modes": [
+      "게임패드",
+      "트랙패드",
+      "키보드"
+    ],
+    "tips": [
+      "익숙한 버튼 배치를 선택하세요.",
+      "두 손가락으로 스크롤하세요.",
+      "Relay에서 바로 입력하세요."
+    ]
+  },
+  "pt-br": {
+    "language": "Português (Brasil)",
+    "home": "Início",
+    "support": "Configuração e suporte",
+    "privacy": "Privacidade",
+    "headline": "Seu computador na palma da mão.",
+    "intro": "Transforme o iPhone ou iPad em controle, trackpad e teclado. Passe do jogo para o bate-papo com um toque.",
+    "latency": "A conexão direta por Wi-Fi ou USB reduz a latência. A resposta varia conforme o dispositivo e a rede.",
+    "download": "Baixe o receptor no computador",
+    "windows": "Extraia todo o ZIP e abra Relay.exe. Clique no ícone da bandeja para ver o código. Só o controle virtual exige ViGEmBus.",
+    "mac": "Abra o Relay na barra de menus e permita Acessibilidade. O controle simula teclado e mouse. O macOS pode bloquear esta versão beta sem notarização.",
+    "pair": "Toque em Conectar, use a mesma rede Wi-Fi confiável ou um cabo USB de dados e insira o código de seis dígitos do computador. Os dados não são criptografados.",
+    "trial": "Teste tudo grátis por 3 dias. Após 72 horas, é preciso fazer uma compra única para continuar. Sem assinatura nem cobrança automática. O início e a verificação do teste exigem internet. Restaure compras nos Ajustes.",
+    "help": "Autorize a rede local e digite o IP se necessário. Para USB, desbloqueie o aparelho, confie no computador e instale Dispositivos Apple no Windows.",
+    "tag": "pt-BR",
+    "policy": [
+      "O Relay envia comandos do controle, teclado e ponteiro diretamente ao receptor Windows / macOS pareado. A rede local permite encontrar PCs próximos. O código autoriza os comandos. Os dados não são criptografados. Use uma rede confiável ou USB.",
+      "Tema e preferências ficam no dispositivo. O receptor salva logs de diagnóstico no PC e pode guardar um código pessoal. Apague o app iOS para remover os ajustes. Dados no Windows em %LOCALAPPDATA%/Relay.",
+      "O app iOS não tem conta, anúncios ou análises. O desenvolvedor não recebe comandos. Seu e-mail e os dados enviados ao suporte são usados para responder à solicitação. Privacidade e exclusão: trotyl15@outlook.com.",
+      "A Apple verifica as compras. Durante o teste, o Relay consulta a hora em trotyl.xyz sem enviar comandos ou dados de compra."
+    ],
+    "modes": [
+      "Controle",
+      "Trackpad",
+      "Teclado"
+    ],
+    "tips": [
+      "Escolha a disposição dos botões.",
+      "Role com dois dedos no trackpad.",
+      "Use o teclado sem sair do Relay."
+    ]
+  }
+}

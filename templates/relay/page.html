@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="{{ c.tag }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relay · {{ c[section] if section else c.headline }}</title>
+<meta name="description" content="{{ c.intro }} {{ c.latency }}">
+<link rel="icon" href="/src/relay/icon.png">
+<link rel="stylesheet" href="/src/relay/site.css">
+{% for k,l in languages.items() %}<link rel="alternate" hreflang="{{ l.tag }}" href="https://www.trotyl.xyz/{{ k }}/relay{{ '/' ~ section if section }}">{% endfor %}
+</head>
+<body>
+{% set base = '/' ~ lang ~ '/relay' %}
+{% set git = 'https://github.com/Trotyl15/relay-desktop' %}
+<main>
+<nav>
+<a href="{{ base if section else '/' }}">← {{ 'Relay' if section else c.home }}</a>
+<span>Relay</span>
+<select aria-label="{{ c.language }}" onchange="location.href=this.value">
+{% for k,l in languages.items() %}<option value="/{{ k }}/relay{{ '/' ~ section if section }}" {{ 'selected' if k == lang }}>{{ l.language }}</option>{% endfor %}
+</select>
+</nav>
+{% if not section %}
+<section class="hero">
+<div>
+<div class="logo"><img src="/src/relay/icon.png" alt="" width="46" height="46">Relay</div>
+<h1>{{ c.headline }}</h1>
+<p>{{ c.intro }}</p>
+<p>{{ c.latency }}</p>
+<div class="actions"><a class="button" href="https://apps.apple.com/app/id6846329137">App Store ↗</a>
+<a href="#desktop">Windows / Mac ↓</a></div>
+</div>
+<div class="gallery">
+<div class="device"><img id="screen" src="/src/relay/{{ lang }}-Controller.jpg" alt="{{ c.modes[0] }}"></div>
+<div class="tabs">
+{% for mode in ['Controller','Trackpad','Keyboard'] %}<button aria-pressed="{{ 'true' if loop.first else 'false' }}" data-img="/src/relay/{{ lang }}-{{ mode }}.jpg" data-tip="{{ c.tips[loop.index0] }}">{{ c.modes[loop.index0] }}</button>{% endfor %}
+</div><small id="tip" aria-live="polite">{{ c.tips[0] }}</small>
+</div>
+</section>
+<script>
+const tabs=document.querySelectorAll('[data-img]'), image=document.getElementById('screen');
+for (const tab of tabs) tab.onclick=()=>{
+  for (const button of tabs) button.setAttribute('aria-pressed',String(tab===button));
+  image.src=tab.dataset.img;
+  image.alt=tab.textContent;
+  document.getElementById('tip').textContent=tab.dataset.tip;
+};
+</script>
+{% endif %}
+{% if section == 'privacy' %}
+<section><h1>{{ c.privacy }}</h1>
+{% for line in c.policy %}<p>{{ line }}</p>{% endfor %}
+</section>
+{% else %}
+<section id="desktop">
+{% if section %}<h1>{{ c.support }}</h1>{% endif %}
+<h2>{{ c.download }}</h2>
+<div class="grid">
+<article><a class="button" href="{{ git }}/releases/latest/download/Relay-Windows-x64.zip">↓ Windows x64 · ZIP</a>
+<p>{{ c.windows }}</p>
+<a href="https://github.com/nefarius/ViGEmBus/releases/tag/v1.22.0">ViGEmBus ↗</a>
+</article>
+<article><a class="button" href="{{ git }}/releases/download/mac-v1.0.0-beta.1/Relay-Mac.zip">↓ macOS 13+ · Beta · ZIP</a>
+<p>{{ c.mac }}</p>
+<a href="{{ git }}/releases/tag/mac-v1.0.0-beta.1">Intel + Apple silicon ↗</a></article>
+</div>
+<h2>Wi-Fi &amp; USB</h2><p>{{ c.pair }}</p>
+{% if section %}<p>{{ c.help }}</p>
+<a href="/src/relay/Windows-notices.zip">Windows · Licenses</a> · <a href="/src/relay/Windows-library-sources.zip">Windows · Source</a>{% endif %}
+<hr><p>{{ c.trial }}</p>
+</section>
+{% endif %}
+<footer><a href="{{ base }}/support">{{ c.support }}</a><a href="{{ base }}/privacy">{{ c.privacy }}</a><a href="{{ git }}">GitHub</a><a href="mailto:trotyl15@outlook.com">trotyl15@outlook.com</a></footer>
+</main>
+</body></html>
